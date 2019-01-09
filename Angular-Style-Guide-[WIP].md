@@ -16,4 +16,4 @@ Stored in `app` will be
 
 Separate everything by feature.
 
-If you have questions add them to this readme and I'll edit the readme with the answer. Or just message me personally lolol
+If you have questions add them to this readme and I'll edit the readme with the answer. Or just message me personally.
