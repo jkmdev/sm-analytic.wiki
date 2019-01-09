@@ -1,1 +1,1 @@
-Welcome to the sm-analytic wiki!
+Welcome to the sm-analytic wiki! If you want to create any relevant documentation this might be a good place to put it.
