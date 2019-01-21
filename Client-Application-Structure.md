@@ -41,6 +41,12 @@ Each component has it's own state, but how do we manage state shared by multiple
 
 Thankfully we can make use of ngrx to do this. It is originally a React concept, however this implementation re-purposes it for angular. Read [this](https://gist.github.com/btroncone/a6e4347326749f938510) for an in-depth guide.
 
+# Rules
+
+1. Don't write all state in the store. If a component has state specific to it and only it, write it in the component's class/controller. Only put things in the store if they're shared across multiple components.
+
+Why? Storing everything in the store will make it difficult to keep track of everything later on.
+
 TBD
 
 ## Interacting with the backend
