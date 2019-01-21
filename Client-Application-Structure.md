@@ -62,5 +62,4 @@ Up for discussion:
 - being strict with SCSS or more casual
 - using [BEM](http://getbem.com/introduction/).
 - using Bootstrap 4 instead of 3
-- Angular Material instead of Bootstrap?
 - using eslint/prettier
