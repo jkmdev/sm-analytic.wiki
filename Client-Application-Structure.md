@@ -41,6 +41,8 @@ Each component has it's own state, but how do we manage state shared by multiple
 
 Thankfully we can make use of ngrx to do this. It is originally a React concept, however this implementation re-purposes it for angular. Read [this](https://gist.github.com/btroncone/a6e4347326749f938510) for an in-depth guide.
 
+TBD
+
 ## Interacting with the backend
 
 TBD
@@ -49,4 +51,10 @@ TBD
 
 This project uses SASS for styling, however if you want to avoid using it you can write regular CSS in .scss (SASS) files as well.  
 
-Up for discussion: using [BEM](http://getbem.com/introduction/).
+Up for discussion: 
+
+- being strict with SCSS or more casual
+- using [BEM](http://getbem.com/introduction/).
+- using Bootstrap 4 instead of 3
+- Angular Material instead of Bootstrap?
+- using eslint/prettier
