@@ -39,7 +39,7 @@ Our application makes heavy use of nested components according to a specific app
 
 Each component has it's own state, but how do we manage state shared by multiple components? There are many different ways of approaching this, some better than others. The hardest thing about our frontend will likely be keeping track of its shared state cleanly and properly.
 
-Thankfully we can make use of redux to do this. It is actually a React concept, however it can still be used with Angular as well.
+Thankfully we can make use of ngrx to do this. It is originally a React concept, however this implementation re-purposes it for angular. Read [this](https://gist.github.com/btroncone/a6e4347326749f938510) for an in-depth guide.
 
 ## Interacting with the backend
 
@@ -47,4 +47,6 @@ TBD
 
 ## Styling
 
-This project uses SASS for styling, however if you want to avoid using it you can write regular CSS in .scss files as well.  
+This project uses SASS for styling, however if you want to avoid using it you can write regular CSS in .scss (SASS) files as well.  
+
+Up for discussion: using [BEM](http://getbem.com/introduction/).
