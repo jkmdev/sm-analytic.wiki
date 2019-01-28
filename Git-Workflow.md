@@ -4,9 +4,11 @@ When working on a new feature or addition to the codebase:
 
 Make sure you're on the master branch and update it with any recent changes. Then create a new branch from master.
 
-`git checkout master`
-`git pull origin master`
-`git checkout -b name-of-branch`
+```
+git checkout master
+git pull origin master
+git checkout -b name-of-branch
+```
 
 ## 2. Keep up to date
 
