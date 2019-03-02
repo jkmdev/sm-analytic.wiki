@@ -46,8 +46,8 @@ Keep in mind you might(?) be able to skip this section and go straight to the ne
 
 1. In `sm-analytic/sm-analytic`: run `dotnet build`, then run `dotnet run`
 2. View the app at `http://myvmlab.senecacollege.ca:6448/` and test what you've made
-3a. If there's a problem but it's not showing in the browser's debugging tool, it will probably WON'T display in the app's build output in the vm's terminal. To view the error, repeat steps 3 and 4 in the previous section by changing `Startup.cs` directly in the VM. No need to change it back afterwards, just run `git reset --hard` when you're done.
-3b. OR change the environment variable ASPNETCORE_ENVIRONMENT to Development as you debug (to see how to do so check the `Other` section in the bottom of this page)
+3. If there's a problem but it's not showing in the browser's debugging tool, it will probably WON'T display in the app's build output in the vm's terminal. To view the error, repeat steps 3 and 4 in the previous section by changing `Startup.cs` directly in the VM. No need to change it back afterwards, just run `git reset --hard` when you're done.
+....OR change the environment variable ASPNETCORE_ENVIRONMENT to Development as you debug (to see how to do so check the `Other` section in the bottom of this page)
 
 ## Making your published changes work in the VM
 
