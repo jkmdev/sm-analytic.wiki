@@ -24,7 +24,7 @@ After logging in to the VM:
 
 The app in the VM is in production mode. This means that when the app is run it likely won't display informative errors (prod prevents this for security reasons) by default. For this reason whenever you want to debug it you need to switch the app into development mode.
 
-Keep in mind you might(?) be able to skip this section and go straight to the next. I just use this because I find it easier atm.
+Keep in mind you might(?) be able to skip this section and go straight to the next. I just use this because I find it easier for debugging atm.
 
 1. In `sm-analytic/sm-analytic`: run `dotnet build`, then run `dotnet run`
 2. View the app at `http://myvmlab.senecacollege.ca:6448/` and test what you've made
@@ -78,7 +78,7 @@ dotnet publish -c release
 sudo systemctl stop sm-analytic.service
 sudo systemctl start sm-analytic.service
 ```
-At this point `http://myvmlab.senecacollege.ca:6448` at the `master` branch should work with your changes. If there are errors after testing you can use the above sections for debugging.
+At this point `http://myvmlab.senecacollege.ca:6448` based off the `master` branch should work with your changes. If there are errors after testing you can use the above sections for debugging.
 
 ## Other
 
